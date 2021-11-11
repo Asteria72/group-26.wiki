@@ -1,27 +1,29 @@
 Welcome to the group-26 wiki!
-#weekly meetings
+## weekly meetings
 [week1](https://ufile.io/ctkjj9rg)
+
 [week2](https://ufile.io/v06f0nfm)
+
 [week3](https://ufile.io/w2b6eec2)
 
-#Stakholder Register
+## Stakholder Register
 [stakholder register](https://ufile.io/yk2a7ful)
 
-#Personas
+## Personas
 [personas](https://ufile.io/gaj7y3if)
 
-#Gantt chart
+## Gantt chart
 [Gantt chart](https://ufile.io/3xod44wr)
 
-#Github boards
+## Github boards
 
-#Resource requirement list
+## Resource requirement list
 [resource requirement](https://ufile.io/2acrv9yh)
 
-#Risk register
+## Risk register
 [risk register](https://ufile.io/0slognbq)
 
-#User Acceptance Test Results
+## User Acceptance Test Results
 |When: When: 04/11/2021 03:00 PM|  |Who: Who: Meki Siv Aaren Fishel|Application: ParkMate||
 |------|-----|-----|------|-----|
 |Note: please make sure you fill all information related to your project below and convert/include link to Wiki Or readme.md (GitHub)
