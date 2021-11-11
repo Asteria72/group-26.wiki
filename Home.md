@@ -22,7 +22,7 @@ Welcome to the group-26 wiki!
 [risk register](https://ufile.io/0slognbq)
 
 #User Acceptance Test Results
-##|When: When: 04/11/2021 03:00 PM|  |Who: Who: Meki Siv Aaren Fishel|Application: ParkMate||
+|When: When: 04/11/2021 03:00 PM|  |Who: Who: Meki Siv Aaren Fishel|Application: ParkMate||
 |------|-----|-----|------|-----|
 |Note: please make sure you fill all information related to your project below and convert/include link to Wiki Or readme.md (GitHub)
 |ID|Scenario Title|Scenario Title|Scenario|Remarks|------|-----|-----|------|-----|
