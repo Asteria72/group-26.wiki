@@ -1,10 +1,11 @@
 Welcome to the group-26 wiki!
 ## weekly meetings
-[week1](https://ufile.io/ctkjj9rg)
+SIV: responsible for establishing GitHub team and member1, completing weekly meetings for iterations 1, 2 and 3, completing stakeholder registration, and uploading documents (or URLs) to GitHub wiki tab. Upload job.
+MEKI: responsible for member2, completing the GitHub board, completing three different roles (fictional roles), and uploading documents (or URLs) to the GitHub wiki tab. Publish the final code using GitHub page.
+Aaren: responsible for member3, complete the detailed Gantt chart, complete the resource requirements list, and upload the document (or URL) to the GitHub wiki tab.
+Fisher: responsible for member4, complete the risk registration, and upload the document (or URL) to the GitHub wiki tab.
+We will take each task more seriously and give feedback and review to each task in time. Actively cooperate to better complete the group work. After these group work, we grow in running in, become more and more tacit understanding, and better save time.
 
-[week2](https://ufile.io/v06f0nfm)
-
-[week3](https://ufile.io/w2b6eec2)
 
 ## Stakholder Register
 | name | title | role | power | interest | requirements | Communication |
