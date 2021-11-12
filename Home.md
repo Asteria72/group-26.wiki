@@ -19,7 +19,7 @@ Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
 [personas](http://docpe.com/Download/111215121556/111215121556.html)
 
 ## Gantt chart
-[Gantt chart](https://ufile.io/3xod44wr)
+[Gantt chart](https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fh1.pdfdo.com%2FDownload%2F111215251624_0AgileGanttchart(1).docx%3Ft%3D793&wdOrigin=BROWSELINK
 
 ## Github boards
 ![网页捕获_12-11-2021_152626_github.com.jpeg](https://i.loli.net/2021/11/12/q3p8Ad4ag7wYrSV.jpg)
