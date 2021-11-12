@@ -22,6 +22,7 @@ Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
 [Gantt chart](https://ufile.io/3xod44wr)
 
 ## Github boards
+![网页捕获_12-11-2021_152626_github.com.jpeg](https://i.loli.net/2021/11/12/q3p8Ad4ag7wYrSV.jpg)
 
 ## Resource requirement list
 <table>
