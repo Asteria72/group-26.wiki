@@ -7,7 +7,12 @@ Welcome to the group-26 wiki!
 [week3](https://ufile.io/w2b6eec2)
 
 ## Stakholder Register
-[stakholder register](https://ufile.io/yk2a7ful)
+| name | title | role | power | interest | requirements | Communication |
+--------|--------|--------|--------|--------|--------|--------|
+Meki|Agent | Manage artists|H| H|5% revenue increase|Wechat|
+Siv|Operator |Planner|L| L|Double cease|_|
+Aaren |CFO| Sponsor|H| H|Revenue is growing at two percent a year|_|
+Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
 
 ## Personas
 [personas](https://ufile.io/gaj7y3if)
