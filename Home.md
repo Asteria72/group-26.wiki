@@ -1,5 +1,11 @@
 Welcome to the group-26 wiki!
 ## weekly meetings
+[week1](http://h8.docpe.com/Download/111215514762/111215514762.html)
+
+[week2](http://h8.docpe.com/Download/111215521608/111215521608.html)
+
+[week3](http://h8.docpe.com/Download/111215525144/111215525144.html)
+
 SIV: responsible for establishing GitHub team and member1, completing weekly meetings for iterations 1, 2 and 3, completing stakeholder registration, and uploading documents (or URLs) to GitHub wiki tab. Upload job.
 MEKI: responsible for member2, completing the GitHub board, completing three different roles (fictional roles), and uploading documents (or URLs) to the GitHub wiki tab. Publish the final code using GitHub page.
 Aaren: responsible for member3, complete the detailed Gantt chart, complete the resource requirements list, and upload the document (or URL) to the GitHub wiki tab.
