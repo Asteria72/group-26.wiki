@@ -16,7 +16,7 @@ Aaren |CFO| Sponsor|H| H|Revenue is growing at two percent a year|_|
 Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
 
 ## Personas
-[personas](https://ufile.io/gaj7y3if)
+[personas](http://docpe.com/Download/111215121556/111215121556.html)
 
 ## Gantt chart
 [Gantt chart](https://ufile.io/3xod44wr)
