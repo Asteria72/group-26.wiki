@@ -24,7 +24,95 @@ Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
 ## Github boards
 
 ## Resource requirement list
-[resource requirement](https://ufile.io/2acrv9yh)
+<table>
+   <tr>
+        <td colspan="2">Deliverable</td>
+        <td rowspan="2">Resource name </td>
+        <td rowspan="2">Amount of resource required in (hours) or (number of items) </td>
+        <td rowspan="2">Cost </td>
+   <tr>
+      <td>Tasks </td>
+      <td>Description </td>
+      <td>
+   <tr>
+      <td>1.0 </td>
+      <td>Planning – prepare meeting </td>
+      <td>Team members meeting (workshop) </td>
+      <td>4 hours </td>
+      <td>4x30$= 120$  </td>
+   </tr>
+   <tr>
+      <td>2.0 </td>
+      <td>Discuss plans </td>
+      <td>Meeting </td>
+      <td>3 hours </td>
+      <td>4x20$=80$ </td>
+   </tr>
+   <tr>
+      <td>2.1 </td>
+      <td>Product feasibility analysis </td>
+      <td>Meeting </td>
+      <td>1 hours </td>
+      <td> </td>
+   </tr>
+   <tr>
+      <td>2.2 </td>
+      <td>Decision a scheme </td>
+      <td>Members meeting</td>
+      <td>1 hours</td>
+      <td></td>
+       </tr>
+   <tr>
+      <td>3.0</td>
+      <td>Design a project</td>
+      <td>Laptop</td>
+      <td>2 laptops</td>
+      <td>2x500$ = 1000$ </td>
+       </tr>
+       <tr>
+      <td>3.1</td>
+      <td>Software and Architecture Detail Design</td>
+      <td>Laptop</td>
+      <td>3 laptops</td>
+      <td>3x500$ = 1500$ </td>
+       </tr>
+        <tr>
+      <td>4.0</td>
+      <td>Prototype production</td>
+      <td>Factory machine
+              Raw material</td>
+      <td>1 Factory machine</td>
+      <td>1000$+520$=1520$ </td>
+       </tr>
+   <tr>
+      <td>4.1 </td>
+      <td>Project installation and debugging</td>
+      <td>Phone and laptop</td>
+      <td>3 phone and 2 laptops</td>
+      <td>3x300$ = 900$ </td>
+   </tr>
+<tr>
+      <td>5.0 </td>
+      <td>Form a production document</td>
+      <td>Meeting
+              Government</td>
+      <td>3 days</td>
+      <td>150$  </td>
+   </tr>
+   <tr>
+      <td>Total </td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>6150$ NZ </td>
+   </tr>
+   <tr>
+      <td></td>
+   </tr>
+</table>
+
+<table>
+   <tr>
 
 ## Risk register
 [risk register](https://ufile.io/0slognbq)
