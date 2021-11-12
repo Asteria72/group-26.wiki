@@ -116,8 +116,7 @@ Fishel | Artist|Make money|L| H|Set up a studio within three years|_|
    <tr>
 
 ## Risk register
-[risk register](https://ufile.io/0slognbq)
-
+![risk_register_01.png](https://i.loli.net/2021/11/12/MVEubnmKes471yq.png)
 ## User Acceptance Test Results
 |When: When: 04/11/2021 03:00 PM|  |Who: Who: Meki Siv Aaren Fishel|Application: ParkMate||
 |------|-----|-----|------|-----|
